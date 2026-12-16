@@ -294,7 +294,7 @@ test_that("BayesianSSMforAS - saved-example diagnostics and current lot are pres
   jaspTools::setPkgOption("module.dirs", normalizePath(testthat::test_path("..", "..")))
   jaspTools::setPkgOption("reinstall.modules", FALSE)
 
-  jaspFile <- testthat::test_path("jaspfiles", "other", "BaySSM.jasp")
+  jaspFile <- jaspTools::examplePath("BaySSM.jasp", source = "other")
   savedOptions <- jaspTools::analysisOptions(jaspFile)
   if (!is.null(attr(savedOptions, "analysisName")))
     savedOptions <- list(savedOptions)
