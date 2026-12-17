@@ -6,7 +6,7 @@ context("Other: BaySampl")
 test_that("BayesianSampling two-region unimodal results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "BaySampl.jasp")
+  jaspFile <- jaspTools::examplePath("BaySampl.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[1]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -46,7 +46,7 @@ test_that("BayesianSampling two-region unimodal results match", {
 test_that("BayesianSampling three-region unrestricted results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "BaySampl.jasp")
+  jaspFile <- jaspTools::examplePath("BaySampl.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[2]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
